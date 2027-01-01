@@ -4,7 +4,7 @@ An n8n workflow that sorts incoming Gmail, drafts replies with AI, and lets you 
 
 ## Features
 
-- Classifies each email: Customer Support, Sales Lead, Billing, Work, Personal, Spam or Other
+- Classifies each email: Customer Support, Sales Lead, Billing, Work, Personal, Verification Code (OTP, sign-in and password reset links), Spam or Other
 - Sets a priority (high, medium, low) and adds Gmail labels
 - Drafts a professional reply and sends it to Telegram
 - Buttons: Send, Skip, Shorter, More professional, Apologize
